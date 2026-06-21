@@ -220,6 +220,8 @@ public class TransactionServiceImpl implements TransactionService {
         return toResponse(transaction);
     }
 
+    
+
     private void publishEvent(Transaction transaction, String eventType) {
         TransactionEvent event = TransactionEvent.builder()
                 .eventType(eventType)
